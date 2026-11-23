@@ -106,6 +106,7 @@ When evaluating solutions in interviews, we aim to optimize both Time and Space 
 |**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 174:Dungeon Game](https://leetcode.com/problems/dungeon-game/) | Hard | C++ | [✅ Code](./solutions/Dungeon_Game.cpp) |
 |**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 207:Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium | C++ | [✅ Code](./solutions/Course_Schedule.cpp) |
 |**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 262:Tips and Users](https://leetcode.com/problems/trips-and-users/) | Hard | C++ | [✅ Code](./solutions/Tips_And_Users.cpp) |
+|**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 130: Sorrounded Regions](https://leetcode.com/problems/surrounded-regions/) | Medium | C++ | [✅ Code](./solutions/Sorrounded_Regions.cpp) |
 
 ---
 
