@@ -110,6 +110,7 @@ When evaluating solutions in interviews, we aim to optimize both Time and Space 
 |**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 96: Unique Binary Search Trees](https://leetcode.com/problems/unique-binary-search-trees/) | Medium | C++ | [✅ Code](./solutions/Unique_Binary_Search_Trees.cpp) |
 |**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 141:Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | C++ | [✅ Code](./solutions/Linked_List_Cycle.cpp) |
 |**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 218: The Skyline Problem](https://leetcode.com/problems/the-skyline-problem/) | Hard | C++ | [✅ Code](./solutions/The_Skyline_Problem.cpp) |
+|**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 61: Rotate List](https://leetcode.com/problems/rotate-list/) | Medium | C++ | [✅ Code](./solutions/Rotate_List.cpp) |
 
 ---
 
