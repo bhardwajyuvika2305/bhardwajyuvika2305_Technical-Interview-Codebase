@@ -112,6 +112,7 @@ When evaluating solutions in interviews, we aim to optimize both Time and Space 
 |**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 218: The Skyline Problem](https://leetcode.com/problems/the-skyline-problem/) | Hard | C++ | [✅ Code](./solutions/The_Skyline_Problem.cpp) |
 |**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 61: Rotate List](https://leetcode.com/problems/rotate-list/) | Medium | C++ | [✅ Code](./solutions/Rotate_List.cpp) |
 |**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 72: Edit Distance](https://leetcode.com/problems/edit-distance/) | Medium | C++ | [✅ Code](./solutions/Edit_Distance.cpp) |
+|**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 164: Maximum Gap](https://leetcode.com/problems/edit-distance/) | Medium | C++ | [✅ Code](./solutions/Maximum_Gap.cpp) |
 
 ---
 
