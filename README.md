@@ -114,6 +114,7 @@ When evaluating solutions in interviews, we aim to optimize both Time and Space 
 |**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 72: Edit Distance](https://leetcode.com/problems/edit-distance/) | Medium | C++ | [✅ Code](./solutions/Edit_Distance.cpp) |
 |**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 164: Maximum Gap](https://leetcode.com/problems/maximum-gap/) | Medium | C++ | [✅ Code](./solutions/Maximum_Gap.cpp) |
 |**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 1023: Camelcase Matching](https://leetcode.com/problems/maximum-gap/) | Medium | C++ | [✅ Code](./solutions/Camelcase_Matching.cpp) |
+|**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 198: House Robber](https://leetcode.com/problems/maximum-gap/) | Medium | C++ | [✅ Code](./solutions/House_Robber.cpp) |
 
 ---
 
