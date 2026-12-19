@@ -118,6 +118,7 @@ When evaluating solutions in interviews, we aim to optimize both Time and Space 
 |**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 100: Same Tree](https://leetcode.com/problems/same-tree/) | Easy | C++ | [✅ Code](./solutions/Same_Tree.cpp) |
 |**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 78: Subsets](https://leetcode.com/problems/subsets/) | Medium | C++ | [✅ Code](./solutions/Subsets.cpp) |
 |**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 147: Insertion Sort List](https://leetcode.com/problems/insertion-sort-list/) | Medium | C++ | [✅ Code](./solutions/Insertion_Sort_List.cpp) |
+|**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 155: Min Stack](https://leetcode.com/problems/min-stack/) | Medium | C++ | [✅ Code](./solutions/Min_Stack.cpp) |
 
 ---
 
