@@ -121,6 +121,7 @@ When evaluating solutions in interviews, we aim to optimize both Time and Space 
 |**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 155: Min Stack](https://leetcode.com/problems/min-stack/) | Medium | C++ | [✅ Code](./solutions/Min_Stack.cpp) |
 |**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 129: Sum Root To Leaf Numbers](https://leetcode.com/problems/sum-root-to-leaf-numbers/) | Medium | C++ | [✅ Code](./solutions/Sum_Root_To_Leaf_Numbers.cpp) |
 |**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 104: Maximum Depth Of Binary Tree](https://leetcode.com/problems/sum-root-to-leaf-numbers/) | Easy | C++ | [✅ Code](./solutions/Maximum_depth_Of_Binary_Tree.cpp) |
+|**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 168:Excel Sheet Column Title](https://leetcode.com/problems/sum-root-to-leaf-numbers/) | Easy | C++ | [✅ Code](./solutions/Excel_Sheet_Column_Title.cpp) |
 
 ---
 
