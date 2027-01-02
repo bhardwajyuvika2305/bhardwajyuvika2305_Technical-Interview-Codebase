@@ -125,6 +125,7 @@ When evaluating solutions in interviews, we aim to optimize both Time and Space 
 |**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 146:LRU Cache](https://leetcode.com/problems/lru-cache/) | Medium| C++ | [✅ Code](./solutions/LRU_Cache.cpp) |
 |**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 197: Rising Temperature](https://leetcode.com/problems/lru-cache/) | Easy | C++ | [✅ Code](./solutions/Rising_Temperature.cpp) |
 |**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 180: Consecutive Numbers](https://leetcode.com/problems/consecutive-numbers/) | Medium | C++ | [✅ Code](./solutions/Consecutive_Numbers.cpp) |
+|**Bloomberg,Adobe,Uber,Meta,Amazon,Apple,Microsoft,Google** | [LC 196: Delete Duplicate Emails](https://leetcode.com/problems/consecutive-numbers/) | Easy | C++ | [✅ Code](./solutions/Delete_Duplicate_Emails.cpp) |
 
 ---
 
